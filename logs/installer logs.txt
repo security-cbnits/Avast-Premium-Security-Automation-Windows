@@ -1,0 +1,12 @@
+[2026-04-07 14:09:17] [STEP] Installing Avast Premium Security...
+[2026-04-07 14:11:24] [SUCCESS] Installation completed
+[2026-04-07 14:11:24] [STEP] Waiting for services to initialize...
+[2026-04-07 14:13:24] [STEP] Validating installation...
+[2026-04-07 14:13:24] [SUCCESS] Antivirus is running
+[2026-04-07 14:13:24] [SUCCESS] Firewall is running
+[2026-04-07 14:13:24] [SUCCESS] Core Tools is running
+[2026-04-07 14:13:24] [SUCCESS] Installation path found: C:\Program Files\Avast Software\Avast
+[2026-04-07 14:13:24] [SUCCESS] Avast Version Installed: 26.3
+[2026-04-07 14:13:24] [INFO] WSC: Avast Antivirus (State=0x041000)
+[2026-04-07 14:13:24] [SUCCESS] Avast registered in Windows Security Center
+[2026-04-07 14:13:24] [SUCCESS] Post-install validation PASSED
